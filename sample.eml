@@ -1,0 +1,30 @@
+Return-Path: <scammer@fake-paypal-support-team.com>
+Delivered-To: victim@example.com
+Received: from mail.fake-paypal-support-team.com (mail.fake-paypal-support-team.com. [192.0.2.1])
+        by mx.example.com with ESMTPS id xyz123
+        for <victim@example.com>; Thu, 12 Mar 2026 10:00:00 -0400 (EDT)
+From: "PayPal Support" <scammer@fake-paypal-support-team.com>
+To: victim@example.com
+Reply-To: really-scammer@gmail.com
+Subject: URGENT: Your PayPal Account Has Been Suspended!
+Date: Thu, 12 Mar 2026 10:00:00 -0400
+Message-ID: <1234567890@fake-paypal-support-team.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 7bit
+
+Dear Customer,
+
+We noticed unusual activity on your PayPal account. As a security measure, we have temporarily suspended your account until we can verify your identity.
+
+Please click the link below immediately to safely unlock your account and prevent permanent closure:
+
+http://192.168.1.100/login/secure/verify
+
+Alternatively, you can visit this link:
+https://paypal.customer-support-urgent-verify-update.com/login
+
+Failure to verify within 24 hours will result in permanent account termination and legal action.
+
+Thank you,
+PayPal Security Team
